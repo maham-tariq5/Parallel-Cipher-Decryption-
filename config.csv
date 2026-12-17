@@ -1,0 +1,5 @@
+Configuration,Mean,Median
+Serial,159.467,156.422   
+Parallel (p=2),156.688,157.257   
+Parallel (p=3),88.849,87.263    
+Parallel (p=4),70.380,70.112   

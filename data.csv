@@ -1,0 +1,41 @@
+Configuration,Run,Time_Seconds
+Serial,1,178.262
+Serial,2,156.934
+Serial,3,169.645
+Serial,4,156.153
+Serial,5,154.989
+Serial,6,153.395
+Serial,7,166.338
+Serial,8,152.076
+Serial,9,150.184
+Serial,10,156.691
+Parallel (p=2),1,158.534
+Parallel (p=2),2,153.461
+Parallel (p=2),3,152.924
+Parallel (p=2),4,156.089
+Parallel (p=2),5,163.759
+Parallel (p=2),6,160.05
+Parallel (p=2),7,151.665
+Parallel (p=2),8,152.044
+Parallel (p=2),9,158.426
+Parallel (p=2),10,159.925
+Parallel (p=3),1,83.535
+Parallel (p=3),2,90.76
+Parallel (p=3),3,87.811
+Parallel (p=3),4,82.369
+Parallel (p=3),5,82.306
+Parallel (p=3),6,86.18
+Parallel (p=3),7,86.715
+Parallel (p=3),8,94.683
+Parallel (p=3),9,98.138
+Parallel (p=3),10,95.993
+Parallel (p=4),1,75.31
+Parallel (p=4),2,68.545
+Parallel (p=4),3,67.751
+Parallel (p=4),4,68.767
+Parallel (p=4),5,64.998
+Parallel (p=4),6,71.456
+Parallel (p=4),7,72.479
+Parallel (p=4),8,64.71
+Parallel (p=4),9,74.766
+Parallel (p=4),10,75.017
