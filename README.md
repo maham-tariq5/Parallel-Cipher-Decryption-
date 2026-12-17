@@ -8,11 +8,6 @@ A parallel brute-force decryption tool built with **Open MPI**. The project encr
 - [How It Works](#how-it-works)
 - [Prerequisites](#prerequisites)
 - [Compilation](#compilation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Performance & Benchmarking](#performance--benchmarking)
-- [Limitations & Bottlenecks](#limitations--bottlenecks)
-- [Testing](#testing)
 
 ## Overview
 The cipher maps up to 11 unique lowercase letters in a message (`MAX_LETTERS = 11`, max message length 255) to a random permutation of those same letters. Decryption tests every $n!$ permutation of a message's unique letter set using Heap's algorithm and validates candidate plaintexts against a dictionary using `bsearch`.
