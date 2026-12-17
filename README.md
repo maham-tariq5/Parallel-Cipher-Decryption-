@@ -1,6 +1,6 @@
 # Parallel Cipher Decryption with Open MPI
 
-A C11 parallel brute-force decryption tool built with **Open MPI** for **CIS 3090 (Assignment 2)**. The project encrypts lowercase text messages using a random per-message letter-permutation substitution cipher and decrypts batches of ciphertexts by exhaustively searching all $n!$ permutations against a sorted dictionary, comparing a serial implementation against a dynamic manager-worker MPI version.
+A parallel brute-force decryption tool built with **Open MPI**. The project encrypts lowercase text messages using a random per-message letter-permutation substitution cipher and decrypts batches of ciphertexts by exhaustively searching all $n!$ permutations against a sorted dictionary, comparing a serial implementation against a dynamic manager-worker MPI version.
 
 ## Table of Contents
 - [Overview](#overview)
